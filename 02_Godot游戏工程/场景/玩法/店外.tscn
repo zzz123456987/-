@@ -1,0 +1,163 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://场景/玩法/店外.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://美术/场景/探索/洞穴-1.png" id="2_cave"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_shade"]
+bg_color = Color(0.02, 0.025, 0.02, 0.58)
+
+[node name="店外" type="Control"]
+visible = false
+z_index = 300
+layout_mode = 0
+offset_right = 640.0
+offset_bottom = 360.0
+script = ExtResource("1_script")
+
+[node name="背景" type="TextureRect" parent="."]
+layout_mode = 0
+offset_right = 640.0
+offset_bottom = 360.0
+mouse_filter = 2
+texture = ExtResource("2_cave")
+
+[node name="顶部" type="ColorRect" parent="."]
+layout_mode = 0
+offset_right = 640.0
+offset_bottom = 54.0
+mouse_filter = 2
+color = Color(0.02, 0.025, 0.02, 0.58)
+
+[node name="区域标题" type="Label" parent="."]
+layout_mode = 0
+offset_left = 150.0
+offset_top = 3.0
+offset_right = 630.0
+offset_bottom = 29.0
+mouse_filter = 2
+theme_override_font_sizes/font_size = 16
+text = "洞穴 · 浅层"
+horizontal_alignment = 1
+
+[node name="结果" type="Label" parent="."]
+layout_mode = 0
+offset_left = 150.0
+offset_top = 29.0
+offset_right = 630.0
+offset_bottom = 51.0
+mouse_filter = 2
+theme_override_font_sizes/font_size = 11
+horizontal_alignment = 1
+
+[node name="底栏" type="ColorRect" parent="."]
+layout_mode = 0
+offset_top = 260.0
+offset_right = 640.0
+offset_bottom = 360.0
+mouse_filter = 2
+color = Color(0.02, 0.025, 0.02, 0.68)
+
+[node name="区域选择" type="Control" parent="."]
+layout_mode = 0
+offset_right = 640.0
+offset_bottom = 360.0
+mouse_filter = 2
+
+[node name="洞穴" type="Button" parent="区域选择"]
+layout_mode = 0
+offset_left = 150.0
+offset_top = 265.0
+offset_right = 222.0
+offset_bottom = 291.0
+theme_override_font_sizes/font_size = 12
+text = "洞穴"
+
+[node name="高山" type="Button" parent="区域选择"]
+layout_mode = 0
+offset_left = 226.0
+offset_top = 265.0
+offset_right = 298.0
+offset_bottom = 291.0
+theme_override_font_sizes/font_size = 12
+text = "高山"
+
+[node name="海洋" type="Button" parent="区域选择"]
+layout_mode = 0
+offset_left = 302.0
+offset_top = 265.0
+offset_right = 374.0
+offset_bottom = 291.0
+theme_override_font_sizes/font_size = 12
+text = "海洋"
+
+[node name="垃圾场" type="Button" parent="区域选择"]
+layout_mode = 0
+offset_left = 378.0
+offset_top = 265.0
+offset_right = 478.0
+offset_bottom = 291.0
+theme_override_font_sizes/font_size = 12
+text = "垃圾场(待图)"
+disabled = true
+
+[node name="层操作" type="Control" parent="."]
+layout_mode = 0
+offset_right = 640.0
+offset_bottom = 360.0
+mouse_filter = 2
+
+[node name="上一层" type="Button" parent="层操作"]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 296.0
+offset_right = 100.0
+offset_bottom = 324.0
+theme_override_font_sizes/font_size = 12
+text = "上一层"
+
+[node name="下一层" type="Button" parent="层操作"]
+layout_mode = 0
+offset_left = 106.0
+offset_top = 296.0
+offset_right = 190.0
+offset_bottom = 324.0
+theme_override_font_sizes/font_size = 12
+text = "下一层"
+
+[node name="搜寻" type="Button" parent="层操作"]
+layout_mode = 0
+offset_left = 202.0
+offset_top = 296.0
+offset_right = 362.0
+offset_bottom = 324.0
+theme_override_font_sizes/font_size = 12
+text = "搜寻一次（15分钟）"
+
+[node name="找隐藏" type="Button" parent="层操作"]
+layout_mode = 0
+offset_left = 374.0
+offset_top = 296.0
+offset_right = 504.0
+offset_bottom = 324.0
+theme_override_font_sizes/font_size = 12
+text = "寻找隐藏入口"
+
+[node name="本次收获" type="Label" parent="."]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 331.0
+offset_right = 624.0
+offset_bottom = 357.0
+mouse_filter = 2
+theme_override_font_sizes/font_size = 11
+text = "本次收获：无"
+
+[node name="返回" type="Button" parent="."]
+z_index = 10
+layout_mode = 0
+offset_left = 16.0
+offset_top = 16.0
+offset_right = 128.0
+offset_bottom = 52.0
+theme_override_font_sizes/font_size = 12
+text = "返回店铺"

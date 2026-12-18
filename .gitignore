@@ -1,0 +1,10 @@
+**/.godot/
+**/.venv/
+**/__pycache__/
+**/mcp_venv/
+**/mcp_runtime/
+**/godot_appdata/
+**/local_appdata/
+**/fastmcp_home/
+**/node_modules/
+*.log

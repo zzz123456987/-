@@ -1,0 +1,42 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://美术/格子/背景.png" id="1_background"]
+[ext_resource type="Texture2D" path="res://美术/格子/箱子.png" id="2_crate"]
+[ext_resource type="Texture2D" path="res://美术/格子/背包.png" id="3_bag"]
+[ext_resource type="Texture2D" path="res://美术/格子/成品.png" id="4_product"]
+[ext_resource type="Texture2D" path="res://美术/格子/材料.png" id="5_material"]
+[ext_resource type="Texture2D" path="res://美术/格子/按钮.png" id="6_button"]
+[ext_resource type="Texture2D" path="res://美术/格子/文字区域.png" id="7_text_area"]
+[ext_resource type="Texture2D" path="res://美术/格子/工具.png" id="8_tool"]
+
+[node name="背景" type="Sprite2D"]
+position = Vector2(320, 180)
+texture = ExtResource("1_background")
+
+[node name="箱子" type="Sprite2D" parent="."]
+position = Vector2(-157, -58)
+texture = ExtResource("2_crate")
+
+[node name="背包" type="Sprite2D" parent="."]
+position = Vector2(-198, 139)
+texture = ExtResource("3_bag")
+
+[node name="成品" type="Sprite2D" parent="."]
+position = Vector2(198, 23)
+texture = ExtResource("4_product")
+
+[node name="材料" type="Sprite2D" parent="."]
+position = Vector2(198, -119)
+texture = ExtResource("5_material")
+
+[node name="按钮" type="Sprite2D" parent="."]
+position = Vector2(61, 122)
+texture = ExtResource("6_button")
+
+[node name="文字区域" type="Sprite2D" parent="."]
+position = Vector2(198, 119)
+texture = ExtResource("7_text_area")
+
+[node name="工具" type="Sprite2D" parent="."]
+position = Vector2(50, -50)
+texture = ExtResource("8_tool")

@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://csj0lnwopsa0m"]
+
+[ext_resource type="Texture2D" uid="uid://dr0dn73ahspkj" path="res://美术/场景/页面_店铺_主场景-1.png" id="1_tjxkc"]
+[ext_resource type="Texture2D" uid="uid://crnyhnjgvtq3c" path="res://美术/场景/出去.png" id="2_gar5r"]
+[ext_resource type="Texture2D" uid="uid://diom2udnem4dk" path="res://美术/场景/页面_店铺_桌子.png" id="3_rcdej"]
+[ext_resource type="Texture2D" uid="uid://uv8o4cuglknn" path="res://美术/格子/图层 4.png" id="4_g46b1"]
+
+[node name="页面店铺主场景1" type="Sprite2D" unique_id=333211178]
+position = Vector2(320, 180)
+texture = ExtResource("1_tjxkc")
+
+[node name="出去" type="Sprite2D" parent="." unique_id=1736726405]
+position = Vector2(-11, 27)
+texture = ExtResource("2_gar5r")
+
+[node name="页面店铺桌子" type="Sprite2D" parent="." unique_id=1843320537]
+position = Vector2(0, 96)
+texture = ExtResource("3_rcdej")
+
+[node name="图层4" type="Sprite2D" parent="." unique_id=1466356018]
+position = Vector2(-258, 130)
+scale = Vector2(1, 0.9868421)
+texture = ExtResource("4_g46b1")
